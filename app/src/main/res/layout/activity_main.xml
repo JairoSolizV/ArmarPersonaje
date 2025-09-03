@@ -1,0 +1,111 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <!-- Frame con el personaje y accesorios -->
+    <FrameLayout
+        android:id="@+id/framePersonaje"
+        android:layout_width="300dp"
+        android:layout_height="400dp">
+
+        <ImageView
+            android:id="@+id/ivPersonaje"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/hello_kitty"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/ivRopa"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="170dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ropa1"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/ivSombrero"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="300dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/sombrero1"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/ivMano"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="250dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/mano1"
+            android:visibility="invisible" />
+    </FrameLayout>
+
+    <!-- Botones y barras de progreso -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnRopa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ropa" />
+
+        <ProgressBar
+            android:id="@+id/progressRopa"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnSombrero"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sombrero" />
+
+        <ProgressBar
+            android:id="@+id/progressSombrero"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnMano"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mano" />
+
+        <ProgressBar
+            android:id="@+id/progressMano"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="0" />
+    </LinearLayout>
+
+</LinearLayout>
